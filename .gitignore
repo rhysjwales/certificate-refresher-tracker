@@ -1,0 +1,10 @@
+# Generated reports (the sample report is kept in sample-output/)
+reports/
+
+# PowerShell
+*.ps1xml.bak
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
