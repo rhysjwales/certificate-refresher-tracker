@@ -2,9 +2,35 @@
 
 A small PowerShell tool that checks a staff certificate and training register, flags anything **expired** or **expiring soon**, and writes a clear summary report. It is useful for small businesses that need to keep on top of first aid, food hygiene, forklift, gas safety, safeguarding and other refresher training.
 
+[More of my work on rhysj.wales](https://rhysj.wales)
+
+![Certificate expiry report showing sample data](docs/screenshot.png)
+
+*Sample report rendered from the Markdown file included in this repository.*
+
 It builds on the same habits used in IT and access governance work: keeping a tidy register, reviewing it regularly, and acting before something lapses.
 
 All names, roles and providers in the sample data are fictional.
+
+## Why it matters
+
+The same approach applies to credentials and certificates used by IT systems: keep a register, check it regularly and deal with anything before it expires.
+
+## What this project shows
+
+PowerShell, CSV processing and writing reports that can run on a schedule.
+
+## Quick start
+
+Requires PowerShell.
+
+```powershell
+git clone https://github.com/rhysjwales/certificate-refresher-tracker.git
+cd certificate-refresher-tracker
+pwsh ./Check-ExpiringCertificates.ps1
+```
+
+The included sample data is fictional. No real people, companies or access records are used in the samples.
 
 ## Files
 
